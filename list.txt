@@ -4,6 +4,8 @@ roskomsvoboda.org
 losslessscaling.com
 rg-adguard.net
 flacdownloader.com
+crystalidea.com
+pulsesync.dev
 
 # Моды, кряки и файлообменики
 anadius.cc
