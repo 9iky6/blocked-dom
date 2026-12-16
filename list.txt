@@ -12,10 +12,6 @@ anadius.cc
 filecrypt.cc
 multiup.io
 
-# игры
-playfabapi.com
-steamonline.com
-
 # кино
 themoviedb.org
 tmdb.org
