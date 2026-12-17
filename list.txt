@@ -19,6 +19,4 @@ tmdb.org
 # для читалки
 kobo.com
 kobobooks.com
-kobo.ca
 rakuten.com
-rakuten.co.jp
